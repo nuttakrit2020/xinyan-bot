@@ -876,6 +876,10 @@ const handleUserMessage = async (userId, text, base64Image = null, client = null
     });
   }
 
+  if (process.uptime() < 60) {
+    replyMessages.push({ type: 'text', text: '*(หาววว... ข้าเผลอหลับไปเมื่อกี้ ถ้ารอนานหรือต้องให้ทักซ้ำ อย่าโกรธข้านะ ตอนนี้ข้าตื่นเต็มที่แล้ว!)*' });
+  }
+
   return replyMessages;
 };
 
